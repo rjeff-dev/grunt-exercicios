@@ -1,0 +1,74 @@
+@fontPrincipal: "Roboto", sans-serif;
+@fontText: "Audiowide", cursive;
+@textColor: #8f00ff;
+@funtColor: #1a0033;
+@cianoNeon:#00eaff;
+@corInput: #a6ffff;
+@buttonColor: #4b0082;
+@buttext: #ff33cc;
+
+body{
+    background-color: @funtColor;
+    color: @textColor;
+    
+    
+    main{
+        max-width: 960px;
+        width: 100%;
+        margin: 0 auto;
+        font-size: 2em;
+        text-align: center;
+        
+        h1{
+            font-family: @fontText;
+            font-size: 3em;
+        }
+    }
+    
+    button{
+        padding: 16px;
+        cursor: pointer;
+        font-weight: bold;
+        background-color: #4b0082;
+        color: @buttext;
+        font-size: 1.3em;
+        margin-top: 16px;
+        border: none;
+        border-radius: 8px;
+        font-family: @fontPrincipal;
+        &:hover{
+            font-family: @fontText;
+            background-color: @buttonColor;            
+            text-shadow: 0 0 5px @cianoNeon, 0 0 10px @cianoNeon, 0 0 20px @cianoNeon;
+            box-shadow: 0 0 10px @cianoNeon, 0 0 20px @cianoNeon, 0 0 40px @cianoNeon;
+        }
+    }
+
+    input{
+        display: block;
+        margin: 16px auto 0;
+        border: none;
+        font-size: 2em;
+        max-width: 120px;
+        border-bottom: 5px solid @buttonColor;
+        background-color: transparent; // tbm poderia colocar o transparente 
+        text-align: center;
+        color: @corInput;
+    }
+
+    .resultado-final{
+        padding: 16px;
+        margin-top: 120px;
+        border: 8px dotted @cianoNeon;
+        color: @buttext;
+        display: none;
+        
+        span{
+            font-weight: bold;
+            font-size: 3em;
+            display: block;
+            color: @cianoNeon;
+            text-shadow: 0 0 5px @cianoNeon, 0 0 10px @cianoNeon, 0 0 20px @cianoNeon;
+        }
+    }
+}
